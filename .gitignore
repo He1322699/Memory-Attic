@@ -1,0 +1,34 @@
+# 开发工具与构建产物（不要提交）
+.idea/
+.hvigor/
+.hvigor/
+build/
+**/build/
+.preview/
+**/.preview/
+.cxx/
+**/.cxx/
+entry/.test/
+**/.test/
+oh_modules/
+**/oh_modules/
+node_modules/
+local.properties
+*.hap
+*.hsp
+*.har
+*.app
+*.log
+
+# 签名与证书（绝对不要提交）
+*.p12
+*.cer
+*.p7b
+*.csr
+*.jks
+*.keystore
+signingConfigs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
